@@ -62,6 +62,7 @@
 - [CodeGuide](https://codeguide.dev/) - 📖 Tool that builds documentation for AI-built projects automatically.
 - [Gpt-engineer](https://github.com/gpt-engineer-org/gpt-engineer) - 🏗️ Generate an entire codebase with natural language.
 - [OpenDevin](https://github.com/OpenDevin/OpenDevin) - 🤖 An open-source autonomous AI software engineer.
+- [ProPR](https://github.com/integry/propr) - 🤖 Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests.
 - [Repomix](https://github.com/yamadashy/repomix) - 📦 A god-tier tool that packages your entire codebase into a single Prompt.
 - [Sweep](https://github.com/sweepai/sweep) - 🧹 AI-powered GitHub Issue auto-fixer.
 
