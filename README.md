@@ -62,6 +62,7 @@
 - [CodeGuide](https://codeguide.dev/) - 📖 Tool that builds documentation for AI-built projects automatically.
 - [Gpt-engineer](https://github.com/gpt-engineer-org/gpt-engineer) - 🏗️ Generate an entire codebase with natural language.
 - [OpenDevin](https://github.com/OpenDevin/OpenDevin) - 🤖 An open-source autonomous AI software engineer.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Repomix](https://github.com/yamadashy/repomix) - 📦 A god-tier tool that packages your entire codebase into a single Prompt.
 - [Sweep](https://github.com/sweepai/sweep) - 🧹 AI-powered GitHub Issue auto-fixer.
 
