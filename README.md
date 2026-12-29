@@ -109,6 +109,7 @@
 *Understanding the mindset shift behind Vibe-coding.*
 
 - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - 📚 A comprehensive guide to prompt engineering techniques.
+- [DSH Explore](https://dshapp.ai/templates) - 🎮 Practice describing interactions to a coding agent with playable examples and editable prompts for web apps, games and 3D scenes.
 
 
 ---
